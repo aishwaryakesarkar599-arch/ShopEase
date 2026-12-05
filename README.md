@@ -1,8 +1,16 @@
 # 🛍️ ShopEase – Full Stack E-commerce Application
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/React-Frontend-blue?logo=react](https://img.shields.io/badge/React-Frontend-blue?logo=react)" />   \<img src="[https://img.shields.io/badge/Python-Backend-yellow?logo=python](https://img.shields.io/badge/Python-Backend-yellow?logo=python)" />   \<img src="[https://img.shields.io/badge/Django-Framework-green?logo=django](https://img.shields.io/badge/Django-Framework-green?logo=django)" />   \<img src="[https://img.shields.io/badge/Tailwind-CSS-38B2AC?logo=tailwindcss](https://img.shields.io/badge/Tailwind-CSS-38B2AC?logo=tailwindcss)" />   \<img src="[https://img.shields.io/badge/REST-API-orange](https://img.shields.io/badge/REST-API-orange)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/React-Frontend-blue?logo=react" />
+  <img src="https://img.shields.io/badge/Python-Backend-yellow?logo=python" />
+  <img src="https://img.shields.io/badge/Django-Framework-green?logo=django" />
+  <img src="https://img.shields.io/badge/Tailwind-CSS-38B2AC?logo=tailwindcss" />
+  <img src="https://img.shields.io/badge/REST-API-orange" />
+</p>
 
-\<p align="center">   \<b>A modern, responsive, and user-friendly online shopping platform built with React and Django.\</b> \</p>
+<p align="center">
+  <b>A modern, responsive, and user-friendly online shopping platform built with React and Django.</b>
+</p>
 
 ---
 
