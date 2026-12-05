@@ -148,6 +148,6 @@ Backend runs at:
 
 ---
 
-\<p align="center">
-&#x20; 💙 Built with React, Django, and a passion for web development.
-\</p>
+<p align="center">
+  💙 Built with React, Django, and ❤️ passion for creating great web experiences.
+</p>
