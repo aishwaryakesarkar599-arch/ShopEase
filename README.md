@@ -128,10 +128,6 @@ Backend runs at:
 
 🔗 `http://127.0.0.1:8000`
 
-## 📸 Screenshots
-
-*Add screenshots of the homepage, product listing, cart, checkout, and login pages here.*
-
 ## 🔮 Future Enhancements
 
 - 🗄️ MySQL database integration
