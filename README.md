@@ -80,7 +80,7 @@ Follow these steps to run ShopEase locally.
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/aishwaryakesarkar599-arch/ShopEase
 cd ShopEase
 ```
 
